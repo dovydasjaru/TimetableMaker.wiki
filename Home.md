@@ -1,6 +1,11 @@
 # Welcome to the TimetableMaker wiki!
 This project creates excel file with a timetable. Timetable is configurable through config.json file.
 
+## How to run TimetableMaker
+* Download project;
+* Define config.json file in the same directory as main.py to your requirements;
+* In command line interface run ```python main.py``` or run in Python IDE;
+
 ## Configuration of timetable
 ### config.json structure
 ```
