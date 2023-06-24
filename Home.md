@@ -21,7 +21,7 @@ This project creates excel file with a timetable. Timetable is configurable thro
     "Worker2": {},
     ...
   },
-  "positions": list[str]
+  "positions": list[str],
   "starting_date": str,
   "ending_date": str,
   "interval": int
