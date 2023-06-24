@@ -13,7 +13,7 @@ This project creates excel file with a timetable. Timetable is configurable thro
   "workers": {
     "Worker1": {
       "is_in_all_positions": bool,
-      "positions": lsit[str],
+      "positions": list[str],
       "positions_with_help": list[str],
       "appearance_skips": int,
       "date_exceptions": list[str]
@@ -44,6 +44,6 @@ This project creates excel file with a timetable. Timetable is configurable thro
 
 **starting_date** - string of a date in iso format. Defines the starting date of timetable.
 
-**ending_date** - string of a date in iso format. Defines the ending date of timetable, however the timetable may be filled to a later date. This date only ensures the minimum end of a timatable.
+**ending_date** - string of a date in iso format. Defines the ending date of timetable, however the timetable may be filled to a later date. This date only ensures the minimum end of a timetable.
 
 **interval** - integer parameter. Defines the gap in days between each date.
