@@ -24,7 +24,8 @@ This project creates excel file with a timetable. Timetable is configurable thro
   "positions": list[str],
   "starting_date": str,
   "ending_date": str,
-  "interval": int
+  "interval": int,
+  "default_time": str
 }
 ```
 ### Explanation
@@ -47,3 +48,5 @@ This project creates excel file with a timetable. Timetable is configurable thro
 **ending_date** - string of a date in iso format. Defines the ending date of timetable, however the timetable may be filled to a later date. This date only ensures the minimum end of a timetable.
 
 **interval** - integer parameter. Defines the gap in days between each date.
+
+**default_time** - string parameter. Defined as HHMMSS (H - hours, M - minutes, S - seconds), used in iCalendar format writer to set default time for every event.
